@@ -1,4 +1,7 @@
 fonts/*.woff2
 data/
+/termine.json
+/kalender.ics
+/en/calendar.ics
 img/mods/
 .pack/

@@ -1,0 +1,22 @@
+{
+  "timezone": "Europe/Berlin",
+  "events": [
+    {
+      "id": "season-2-start",
+      "start": "2027-01-16T18:00",
+      "updated": "2026-12-02",
+      "title": {
+        "de": "Kronwerke Season 2 startet",
+        "en": "Kronwerke Season 2 starts"
+      },
+      "text": {
+        "de": "Um 18 Uhr lässt dich der Server rein. Platz holen und Pack vorher installieren: https://kronwerke.com/installieren",
+        "en": "The server lets you in at 6 pm German time. Get a place and install the pack before: https://kronwerke.com/en/install"
+      },
+      "url": {
+        "de": "https://kronwerke.com/",
+        "en": "https://kronwerke.com/en/install"
+      }
+    }
+  ]
+}

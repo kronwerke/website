@@ -20,6 +20,8 @@ Static pages in German, with the install guide, the questions, the privacy notic
 
 The only build step is the mod list: CI checks out [kronwerke/pack](https://github.com/kronwerke/pack) and `tools/modlist.py` turns its mod files into `data/mods.json` and small icons, so the list always matches the pack of that release.
 
+The dates (season start, events) are in `tools/termine.json`. `tools/termine.py` builds three files from it: `termine.json` for programs, and `kalender.ics` and `en/calendar.ics` for calendar apps to subscribe to. A new date is one more entry there and a release. `llms.txt` tells a program which addresses of the site it may read without signing in.
+
 ## The sky
 
 The background is not just a picture. `js/galaxy.js` simulates a spiral galaxy in WebGL2, following the density wave model:
@@ -73,6 +75,7 @@ The page should look like it was made for this server and nothing else.
 | `js/names.js` | German names for goals, pillars and items, the planned amounts, and the number format |
 | `impressum.html`, `datenschutz.html`, `discord-bot.html`, `en/` | Legal pages, in German and English |
 | `tools/modlist.py` | Builds `data/mods.json` and `img/mods/` from a checkout of the pack, with the Modrinth API |
+| `tools/termine.py` | Builds `termine.json`, `kalender.ics` and `en/calendar.ics` from `tools/termine.json` |
 | `tools/modstages.py` | Builds `js/modstages.js` from the pack's stage files and the mod jars of a server |
 | `tools/render_sky.py` | Renders the stills of the sky from `js/galaxy.js` |
 | `tools/fonts.sh` | Fetches the font from npm into `fonts/`, pinned and checksummed |
@@ -84,6 +87,7 @@ The page should look like it was made for this server and nothing else.
 ```
 sh tools/fonts.sh
 python3 tools/modlist.py ../pack .
+python3 tools/termine.py .
 python3 -m http.server 8000
 ```
 

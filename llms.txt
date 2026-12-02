@@ -1,0 +1,23 @@
+# Kronwerke
+
+> Kronwerke ist ein deutscher Minecraft-Server mit eigenem Modpack (NeoForge 1.21.1). Season 2 startet am Samstag, 16. Januar 2027, um 18 Uhr deutscher Zeit. Diese Datei nennt die Adressen, die ein Programm ohne Anmeldung und ohne Schlüssel lesen darf.
+
+Alle Adressen antworten auf GET. Bitte nicht öfter als einmal pro Minute abfragen; die Termine ändern sich selten, einmal am Tag reicht dort.
+
+## Termine
+
+- [termine.json](https://kronwerke.com/termine.json): Alle Termine als JSON. `start` und `end` mit Zeitzonen-Offset, dazu `start_utc` und `end_utc`. `end` ist `null`, wenn kein Ende feststeht. Bei `all_day: true` sind `start` und `end` Tage. `id` bleibt für einen Termin immer gleich, `updated` ist der Tag der letzten Änderung.
+- [kalender.ics](https://kronwerke.com/kalender.ics): Dieselben Termine als iCalendar zum Abonnieren, auf Deutsch.
+- [en/calendar.ics](https://kronwerke.com/en/calendar.ics): Dasselbe auf Englisch.
+
+## Server und Season
+
+- [api/status](https://kronwerke.com/api/status): Ob der Server läuft, Zahl der Spieler, Version des Packs, Start der Season (`season.start` mit `season.timezone`) und die Ziele der fünf Stufen mit Fortschritt.
+- [ttv.kronwerke.com/api/live](https://ttv.kronwerke.com/api/live): Welche Kronwerke-Streamer gerade live sind.
+
+## Inhalte
+
+- [data/mods.json](https://kronwerke.com/data/mods.json): Jede Mod im Pack.
+- [qb/book.json](https://kronwerke.com/qb/book.json): Die Kapitel des Questbuchs.
+- [faq](https://kronwerke.com/faq): Die üblichen Fragen.
+- [installieren](https://kronwerke.com/installieren): Wie man das Pack installiert.

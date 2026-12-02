@@ -33,6 +33,10 @@ jobs:
           pip install --quiet Pillow
           python tools/modlist.py .pack .
           test -s data/mods.json
+      - name: calendar
+        run: |
+          python tools/termine.py .
+          test -s termine.json && test -s kalender.ics && test -s en/calendar.ics
       - name: check
         run: |
           for f in index.html questbuch.html anmelden.html qb/book.json qb/search.json stufen.html herkunft.html mods.html installieren.html streamer.html partner.html faq.html status.html overlay.html impressum.html datenschutz.html discord-bot.html en/imprint.html en/privacy.html en/discord-bot.html en/install.html en/faq.html; do test -s "$f"; done
