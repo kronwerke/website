@@ -3,15 +3,15 @@
   "events": [
     {
       "id": "dezember-event-2026",
-      "start": "2026-12-18T18:00",
+      "start": "2026-12-18",
       "updated": "2026-12-02",
       "title": {
         "de": "Kronwerke Dezember-Event",
         "en": "Kronwerke December event"
       },
       "text": {
-        "de": "Los geht es gegen 18 Uhr. Was gespielt wird, stimmt die Community gerade im Discord ab. Tag und Uhrzeit können sich noch ändern.",
-        "en": "It starts around 6 pm German time. The community is voting in the Discord on what is played. Day and time may still change."
+        "de": "Am Abend. Die Uhrzeit wird noch im Discord abgestimmt (18 bis 21 Uhr), ebenso was gespielt wird. Der Tag kann sich noch ändern.",
+        "en": "In the evening. The community is still voting in the Discord on the time (6 to 9 pm German time) and on what is played. The day may still change."
       },
       "url": {
         "de": "https://kronwerke.com/",
