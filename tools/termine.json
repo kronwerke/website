@@ -2,6 +2,23 @@
   "timezone": "Europe/Berlin",
   "events": [
     {
+      "id": "dezember-event-2026",
+      "start": "2026-12-18T18:00",
+      "updated": "2026-12-02",
+      "title": {
+        "de": "Kronwerke Dezember-Event",
+        "en": "Kronwerke December event"
+      },
+      "text": {
+        "de": "Los geht es gegen 18 Uhr. Was gespielt wird, stimmt die Community gerade im Discord ab. Tag und Uhrzeit können sich noch ändern.",
+        "en": "It starts around 6 pm German time. The community is voting in the Discord on what is played. Day and time may still change."
+      },
+      "url": {
+        "de": "https://kronwerke.com/",
+        "en": "https://kronwerke.com/en/install"
+      }
+    },
+    {
       "id": "season-2-start",
       "start": "2027-01-16T18:00",
       "updated": "2026-12-02",
