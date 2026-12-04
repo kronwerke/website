@@ -23,7 +23,8 @@
 
   function render(live) {
     list.textContent = "";
-    for (const s of live.slice(0, 6)) {
+    // every stream that is live, however many: the grid wraps into as many rows as it needs
+    for (const s of live) {
       const a = el("a", "stream");
       a.href = s.url;
       a.rel = "noopener";
